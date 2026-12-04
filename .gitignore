@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI datasets and models
+ai/datasets/
+*.h5
+*.keras
+*.tflite
+
+# Flutter
+.dart_tool/
+.flutter-plugins*
+build/
+
+# Logs and temporary files
+*.log
+*.tmp
+uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
